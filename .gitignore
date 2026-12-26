@@ -56,9 +56,11 @@ coverage/
 Thumbs.db
 
 # =====================================
-# User uploads
+# User uploads & database backups
 # =====================================
 backend/uploads/
+backups/
+*.sql.gz
 
 # =====================================
 # Editor
@@ -75,3 +77,10 @@ backend/uploads/
 # Local tools
 # =====================================
 .taste-skill/
+
+# =====================================
+# Security scan reports (generated)
+# =====================================
+security-reports/
+.sonarqube-admin-password
+
